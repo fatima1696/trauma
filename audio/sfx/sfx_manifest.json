@@ -1,0 +1,129 @@
+{
+  "ambientPad": {
+    "file": "ambient_pad.wav",
+    "gainDb": -25.5
+  },
+  "voiceoverGainDb": 0.0,
+  "cues": [
+    {
+      "time": 2.42,
+      "file": "cafe_clink.wav",
+      "gainDb": -14.5,
+      "note": "Off-screen cafe glass clink triggers Maya's eye saccade & head turn"
+    },
+    {
+      "time": 4.9,
+      "file": "radar_ping.wav",
+      "gainDb": -15.0,
+      "note": "'extreme sense of awareness' sensory radar rings"
+    },
+    {
+      "time": 6.95,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.0,
+      "note": "Cut to Shot 2 OTS micro-expression scan"
+    },
+    {
+      "time": 9.4,
+      "file": "pop_forensic.wav",
+      "gainDb": -15.5,
+      "note": "'tone' vocal pitch drop callout"
+    },
+    {
+      "time": 10.45,
+      "file": "pop_forensic.wav",
+      "gainDb": -15.0,
+      "note": "'facial expressions' mouth-corner micro-twitch reticle"
+    },
+    {
+      "time": 11.75,
+      "file": "pop_forensic.wav",
+      "gainDb": -15.5,
+      "note": "'behavior' under-table finger tap & shoe pivot tilt"
+    },
+    {
+      "time": 13.75,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.0,
+      "note": "Pillar wipe into Shot 3 manipulation & prediction"
+    },
+    {
+      "time": 17.15,
+      "file": "cord_snap.wav",
+      "gainDb": -13.5,
+      "note": "'spot manipulation quickly' Maya severs crimson puppeteer threads"
+    },
+    {
+      "time": 19.2,
+      "file": "radar_ping.wav",
+      "gainDb": -16.0,
+      "note": "'predict outcomes' ghostly domino trajectory"
+    },
+    {
+      "time": 21.18,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.5,
+      "note": "Transition into Shot 4 sixth-sense halo"
+    },
+    {
+      "time": 25.35,
+      "file": "vertigo_riser.wav",
+      "gainDb": -13.5,
+      "note": "'But it's actually a survival response' Dolly-Zoom + Amygdala X-ray"
+    },
+    {
+      "time": 28.1,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.0,
+      "note": "Flashback cut to Shot 5 childhood doorway"
+    },
+    {
+      "time": 34.45,
+      "file": "clock_freeze.wav",
+      "gainDb": -14.5,
+      "note": "'every silence' clock tick freezes"
+    },
+    {
+      "time": 35.72,
+      "file": "low_footstep_thud.wav",
+      "gainDb": -13.5,
+      "note": "'every shift in energy' hallway shadow & floorboard thud"
+    },
+    {
+      "time": 37.22,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.5,
+      "note": "Cut to Shot 6A 2:14 AM exhaustion"
+    },
+    {
+      "time": 43.0,
+      "file": "whoosh_deep.wav",
+      "gainDb": -16.5,
+      "note": "Cut to Shot 6B walking past coworkers"
+    },
+    {
+      "time": 43.95,
+      "file": "pop_forensic.wav",
+      "gainDb": -16.0,
+      "note": "'question people's intentions' bracket"
+    },
+    {
+      "time": 50.35,
+      "file": "armor_drop.wav",
+      "gainDb": -14.0,
+      "note": "'protected you in the past' unclasping & setting down iron forearm armor"
+    },
+    {
+      "time": 54.05,
+      "file": "healing_chime.wav",
+      "gainDb": -14.5,
+      "note": "'Healing begins' golden-hour dawn & PFC regulation"
+    },
+    {
+      "time": 57.4,
+      "file": "radar_ping.wav",
+      "gainDb": -16.5,
+      "note": "'real danger and old fear' final clarity settle"
+    }
+  ]
+}

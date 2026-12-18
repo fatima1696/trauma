@@ -1,0 +1,58 @@
+name: Render 2.5D Cinematic Vector Video
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies (faster-whisper + numpy)
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install numpy faster-whisper
+          fi
+
+      - name: Install Node dependencies & Playwright Chromium
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Extract word-level Whisper captions & synthesize procedural WAV SFX
+        run: |
+          python scripts/extract_captions.py --audio audio/voiceover.mp3 --output captions.json --model base
+          python scripts/generate_sfx.py
+
+      - name: Render 1080x1920 30fps MP4 via Playwright + FFmpeg
+        run: node render.js
+
+      - name: Upload rendered output.mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: trauma-awareness-output-mp4
+          path: output.mp4
+          retention-days: 14

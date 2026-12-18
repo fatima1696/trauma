@@ -1,0 +1,14 @@
+{
+  "name": "trauma-awareness-vector",
+  "version": "1.0.0",
+  "description": "1080x1920 30fps 2.5D Cinematic Layered Vector Motion Graphics Explainer — Trauma Survivors & Hyper-Awareness",
+  "type": "module",
+  "scripts": {
+    "render": "node render.js",
+    "preview": "node render.js --preview",
+    "mix": "node render.js --mix-only"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
